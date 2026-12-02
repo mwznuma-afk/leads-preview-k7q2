@@ -1,0 +1,23 @@
+name: Close the preview
+# Runs every day at 00:05 Malaysia time. From the date in CLOSE_ON, it replaces the page with a closed notice
+# and removes the data. To extend access, change the date in CLOSE_ON.
+on:
+  schedule:
+    - cron: "5 16 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Close when due
+        run: |
+          today=$(TZ=Asia/Kuala_Lumpur date +%F)
+          if [[ "$today" < "$(cat CLOSE_ON)" ]] || [ ! -d data ]; then echo "Open until $(cat CLOSE_ON)"; exit 0; fi
+          cp closed.html index.html
+          git rm -rq data brand
+          git config user.name "mWz Consortium"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -m "Preview closed" && git push

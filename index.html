@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-mwz-family="frontier">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export Readiness Radar · mWz Consortium</title>
+<meta name="description" content="Export Readiness Radar by mWz Consortium. Weekly scan of official development-bank and national-portal notices for architectural work abroad. Built and owned by mWz Consortium Sdn Bhd.">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* =====================================================================
+   mWz family theme tokens · v1.0 · 24 September 2026
+   Paste at the top of your site's main stylesheet. Then point your own
+   colours, fonts, buttons, cards and status chips at these tokens.
+   The values are taken from the mWz main site so every sibling matches it.
+   ===================================================================== */
+:root{
+  --mwz-navy:#0A1826; --mwz-navy-2:#0C212D;
+  --mwz-paper:#EDF2F6; --mwz-panel:#F8FAFC; --mwz-panel-2:#E1E9F0;
+  --mwz-ink:#0C2033; --mwz-ink-2:#3B5569; --mwz-ink-3:#6B8598;
+  --mwz-rule:#C0CFDB; --mwz-rule-soft:#D5E0E8;
+  --mwz-blue:#047EC1; --mwz-blue-ink:#045F92; --mwz-blue-wash:#DDEEFA;
+  --mwz-gold:#C79404; --mwz-gold-ink:#8A6602; --mwz-gold-wash:#F7EEDA;
+  --mwz-teal:#1F9C8E;
+  --mwz-good:#2F7D4F; --mwz-warn:#B0741A; --mwz-crit:#B03B2E;
+  --mwz-on-navy:#E4EEF6; --mwz-on-navy-2:#94AFC4;
+  --mwz-radius:6px;
+  --mwz-font-display:"Big Shoulders Display","Arial Narrow",sans-serif;
+  --mwz-font-body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mwz-font-mono:"IBM Plex Mono",ui-monospace,monospace;
+  /* Lead accent: blue for Professional Education sites (default here) */
+  --mwz-lead:var(--mwz-blue); --mwz-lead-ink:var(--mwz-blue-ink); --mwz-lead-wash:var(--mwz-blue-wash);
+}
+/* Frontier Organisations sites: add data-mwz-family="frontier" to the <html> tag to switch the lead accent to gold */
+:root[data-mwz-family="frontier"]{--mwz-lead:var(--mwz-gold); --mwz-lead-ink:var(--mwz-gold-ink); --mwz-lead-wash:var(--mwz-gold-wash)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --mwz-navy:#071320; --mwz-navy-2:#0C212D;
+  --mwz-paper:#0A1826; --mwz-panel:#0F2436; --mwz-panel-2:#173047;
+  --mwz-ink:#DCE8F0; --mwz-ink-2:#9CB4C6; --mwz-ink-3:#6E8AA0;
+  --mwz-rule:#27435A; --mwz-rule-soft:#1E374C;
+  --mwz-blue:#3AA5E0; --mwz-blue-ink:#72C5F0; --mwz-blue-wash:#0D2E44;
+  --mwz-gold:#D9A21F; --mwz-gold-ink:#E8BC5A; --mwz-gold-wash:#2A2109;
+  --mwz-teal:#2FA192;
+  --mwz-good:#4FA871; --mwz-warn:#D19A3C; --mwz-crit:#D96A58;
+  --mwz-on-navy:#DCE8F0; --mwz-on-navy-2:#8AA6BC;
+}}
+
+/* ---------- Base components (use these, or map your own classes to them) ---------- */
+body{background:var(--mwz-paper); color:var(--mwz-ink); font-family:var(--mwz-font-body); font-size:15.5px; line-height:1.6}
+h1,h2,h3{font-family:var(--mwz-font-display); line-height:1.02; text-wrap:balance}
+h1{font-size:clamp(38px,6.5vw,72px); font-weight:800; line-height:.95}
+h2{font-size:clamp(28px,4.2vw,44px); font-weight:700}
+h3{font-size:clamp(21px,2.4vw,26px); font-weight:700}
+a{color:var(--mwz-blue-ink); text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--mwz-blue); outline-offset:3px}
+.mwz-band-navy{background:var(--mwz-navy); color:var(--mwz-on-navy)}
+.mwz-label{font:500 10.5px/1.2 var(--mwz-font-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--mwz-ink-3)}
+.mwz-btn{display:inline-flex; align-items:center; gap:10px; background:var(--mwz-gold); color:#0A1826; border:0; border-radius:var(--mwz-radius);
+  padding:14px 24px; font:600 11.5px/1 var(--mwz-font-mono); letter-spacing:.1em; text-transform:uppercase; text-decoration:none; cursor:pointer}
+.mwz-btn:hover{filter:brightness(1.08)}
+.mwz-btn-ghost{background:transparent; color:var(--mwz-gold-ink); border:1.5px solid var(--mwz-gold)}
+.mwz-band-navy .mwz-btn-ghost{color:var(--mwz-gold)}
+.mwz-card{background:var(--mwz-panel); border:1px solid var(--mwz-rule-soft); border-top:4px solid var(--mwz-lead); padding:20px}
+.mwz-chip{display:inline-block; font:500 10px/1.6 var(--mwz-font-mono); letter-spacing:.08em; text-transform:uppercase; padding:2px 8px; border:1px solid currentColor; white-space:nowrap}
+.mwz-chip.is-live{color:var(--mwz-good)}
+.mwz-chip.is-planned{color:var(--mwz-ink-3)}
+.mwz-band-navy .mwz-chip.is-live{color:#4FA871}
+.mwz-band-navy .mwz-chip.is-planned{color:#94AFC4}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+
+/* ---------- Export Readiness Radar · site styles, on the family tokens ---------- */
+:root{--bg:var(--mwz-paper);--panel:var(--mwz-panel);--panel2:var(--mwz-panel-2);--line:var(--mwz-rule-soft);--line2:var(--mwz-rule);
+  --text:var(--mwz-ink);--text2:var(--mwz-ink-2);--muted:var(--mwz-ink-3);--gold:var(--mwz-gold);--gold2:var(--mwz-gold-ink);
+  --teal:var(--mwz-teal);--red:var(--mwz-crit);--green:var(--mwz-good);--warn:var(--mwz-warn);--link:var(--mwz-blue-ink);
+  --disp:var(--mwz-font-display);--body:var(--mwz-font-body);--mono:var(--mwz-font-mono)}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--link)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* Opening banner: navy, gold rule, official mark, product name, status chip, drawing title block */
+.band{position:relative;background:var(--mwz-navy);color:var(--mwz-on-navy);border-bottom:2px solid var(--mwz-gold);padding:28px 0 24px}
+.band .wrap{display:flex;gap:22px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap}
+.xh{position:absolute;width:16px;height:16px;opacity:.75}
+.xh:before,.xh:after{content:"";position:absolute;background:var(--mwz-gold)}
+.xh:before{left:7.25px;top:0;width:1.5px;height:16px}.xh:after{top:7.25px;left:0;height:1.5px;width:16px}
+.xh i{position:absolute;inset:4px;border:1.5px solid var(--mwz-gold);border-radius:50%}
+.xh.tl{left:8px;top:8px}.xh.tr{right:8px;top:8px}.xh.bl{left:8px;bottom:8px}.xh.br{right:8px;bottom:8px}
+.brand{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.brand img{height:30px;width:auto;display:block;margin:15px 0}
+.band h1{margin:0;color:#fff;font-size:clamp(34px,6vw,64px)}
+.byline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.byline .by{font:500 11px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mwz-on-navy-2)}
+.sub{color:var(--mwz-on-navy-2);font-size:14px;margin-top:10px;max-width:640px}
+.tblock{border:1.5px solid var(--mwz-gold);font:12px/1.2 var(--mono);display:grid;grid-template-columns:auto auto;min-width:250px;color:var(--mwz-on-navy)}
+.tblock div{padding:6px 9px;border-bottom:1px solid rgba(255,255,255,.14)}
+.tblock div:nth-child(odd){color:#D9A21F;border-right:1px solid rgba(255,255,255,.14);text-transform:uppercase;letter-spacing:.1em;font-size:10.5px}
+.tblock div:nth-last-child(-n+2){border-bottom:0}
+.health{display:inline-flex;gap:6px;align-items:center;color:#4FA871}
+.health:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.health.warn{color:#D19A3C}
+/* Controls */
+.controls{display:grid;grid-template-columns:1fr repeat(4,minmax(0,170px)) auto;gap:10px;margin:22px 0 16px}
+@media(max-width:900px){.controls{grid-template-columns:1fr 1fr}.controls .search{grid-column:1/-1}}
+.search{position:relative}
+input,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line2);padding:10px 12px;border-radius:0;width:100%}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}
+select.on{border-color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+.mwz-btn{justify-content:center}
+.sugg{position:absolute;left:0;right:0;top:100%;z-index:20;background:var(--panel);border:1px solid var(--gold);border-top:0;max-height:320px;overflow:auto;display:none;box-shadow:0 8px 20px rgba(10,24,38,.12)}
+.sugg.on{display:block}
+.sugg div{padding:9px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+.sugg div.act,.sugg div:hover{background:var(--mwz-gold-wash)}
+.sugg small{font:500 10px var(--mono);letter-spacing:.1em;color:var(--gold2);text-transform:uppercase;white-space:nowrap}
+.sugg b{color:var(--gold2);font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line2);background:var(--panel)}
+.seg button{font:600 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:11px 12px;border:0;background:transparent;color:var(--text2);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--mwz-navy);color:#fff}
+/* KPI tiles */
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}}
+.kpi{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--mwz-lead);padding:14px 16px}
+.kpi .n{font:800 44px/1 var(--disp);color:var(--text)}.kpi .n.hot{color:var(--gold2)}
+.kpi .l{color:var(--text2);font-size:13.5px;margin-top:4px}
+/* Panels */
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:900px){.panels{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--mwz-lead);padding:18px 20px}
+.panel h2{font:700 26px/1.05 var(--disp);margin:0}
+.code{font:500 10.5px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.panel .ps{color:var(--text2);font-size:13.5px;margin:4px 0 12px}
+.hbar{display:grid;grid-template-columns:130px 1fr 34px;gap:8px;align-items:center;font-size:13px;margin:5px 0;cursor:pointer}
+.hbar .t{color:var(--text2);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbar .b{height:12px;background:var(--teal)}.hbar .v{font:600 12px var(--mono)}
+.hbar:hover .t,.hbar.sel .t{color:var(--gold2)}.hbar.sel .b{background:var(--gold)}
+.vbars{display:flex;align-items:flex-end;gap:8px;height:190px;border-bottom:1px solid var(--line2);padding-top:22px}
+.vb{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;cursor:pointer}
+.vb .bar{width:100%;max-width:46px;background:var(--teal);position:relative;min-height:2px}
+.vb .bar.tender{background:var(--gold)}
+.vb .bar span{position:absolute;top:-18px;left:0;right:0;text-align:center;font:600 12px var(--mono);color:var(--text)}
+.vlab{display:flex;gap:8px;margin-top:6px}.vlab div{flex:1;text-align:center;font:11px var(--mono);color:var(--muted)}
+.legend{font-size:12.5px;color:var(--text2);margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.rows .r{display:grid;grid-template-columns:96px 1fr auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.rows .r:last-child{border-bottom:0}
+.rows .d{font:600 12.5px var(--mono)}.rows .tag{font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tag.Deadline{color:var(--red)}.tag.Forecast{color:var(--teal)}
+.badge{display:inline-grid;place-items:center;min-width:26px;height:22px;padding:0 6px;font:600 12px var(--mono);background:var(--teal);color:#fff}
+.badge.A{background:var(--green)}.badge.C{background:var(--line2);color:var(--text)}
+/* Sheet tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 0;border-bottom:2px solid var(--gold);position:sticky;top:0;background:var(--bg);z-index:5;padding-top:6px}
+.tab{background:var(--panel);border:1px solid var(--line);border-bottom:0;padding:9px 14px;font:600 11.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--text2)}
+.tab b{margin-left:5px;color:var(--muted)}
+.tab[aria-selected=true]{background:var(--gold);color:#0A1826;border-color:var(--gold)}.tab[aria-selected=true] b{color:#0A1826}
+.tabbar{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:14px 0;flex-wrap:wrap}
+.tabbar .note{color:var(--text2);font-size:14px;max-width:720px}
+.tabbar select{width:auto}
+.sh{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:26px 0 8px}
+.warn{color:#B7791F}
+.lead{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line2);padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:56px 1fr;gap:14px}
+.lead.pA{border-left-color:var(--green)}.lead.pB{border-left-color:var(--gold)}
+.ring{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:600 15px var(--mono);background:conic-gradient(var(--gold) calc(var(--s)*1%),var(--line) 0);position:relative}
+.ring:after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--panel)}.ring span{position:relative;z-index:1}
+.lead h3{margin:0 0 6px;font:600 16px/1.35 var(--body)}
+.lead h3 a{color:var(--text);text-decoration:none}.lead h3 a:hover{color:var(--link);text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{font:500 10px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px solid var(--line2);color:var(--text2);white-space:nowrap}
+.chip.sec{border-color:var(--teal);color:var(--teal)}.chip.new{border-color:var(--gold);color:var(--gold2)}
+.chip.cs{border-color:var(--mwz-navy);background:var(--mwz-navy);color:#fff}
+.chip.when{border-color:var(--red);color:var(--red)}.chip.fc{border-color:var(--teal);color:var(--text)}
+.meta{color:var(--text2);font-size:13px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--gold2);font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+details .why{font:12px/1.7 var(--mono);color:var(--text2);margin-top:6px}
+.flag{color:var(--warn);font-size:12.5px;margin-top:4px}
+.more{display:flex;margin:12px auto 0}
+table.t{width:100%;border-collapse:collapse;font-size:14px;background:var(--panel)}
+table.t th{text-align:left;font:500 10.5px var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);border-bottom:2px solid var(--gold);padding:9px 8px}
+table.t td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
+.tscroll{overflow-x:auto}
+.ok{color:var(--green)}.bad{color:var(--red)}
+.method h3{font:700 24px var(--disp);margin:22px 0 6px}
+.method p,.method li{color:var(--text2);max-width:820px}
+.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line2);background:var(--panel)}
+.credit{margin:40px 0 0;padding:18px 0;border-top:1px solid var(--line);color:var(--text2);font-size:13.5px}
+.credit b{color:var(--text)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:420px){.hbar{grid-template-columns:96px 1fr 30px}.kpi .n{font-size:38px}}
+</style>
+</head>
+<body>
+<div role="note" style="background:#D4A017;color:#0B1A2E;font:600 14px/1.5 Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">
+TEMPORARY ACCESS: this preview is open until 17 December 2026 and will then close. Shared privately by mWz Consortium Sdn Bhd as a sample. Please do not forward or republish.</div>
+<!-- mWz family bar v1.3 · PART A · paste immediately after the opening <body> tag. Do not edit. -->
+<style id="mwzfb-style">
+#mwz-family-bar,#mwz-family-bar *{box-sizing:border-box;margin:0;padding:0;border:0;letter-spacing:normal;text-transform:none;text-decoration:none;background:none;float:none}
+#mwz-family-bar{display:block;position:relative;z-index:1;background:#0A1826;color:#E4EEF6;border-bottom:2px solid #C79404;font:500 13px/1.2 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+#mwz-family-bar .mwzfb-in{max-width:1160px;margin:0 auto;padding:0 20px;min-height:40px;display:flex;align-items:center;gap:14px}
+#mwz-family-bar .mwzfb-back{display:inline-flex;align-items:center;gap:9px;color:#E4EEF6;min-height:40px}
+#mwz-family-bar .mwzfb-back:hover .mwzfb-name{text-decoration:underline;text-underline-offset:3px}
+#mwz-family-bar .mwzfb-back:focus-visible{outline:2px solid #C79404;outline-offset:2px}
+#mwz-family-bar .mwzfb-arrow{color:#C79404;font-weight:600}
+#mwz-family-bar img{display:block;height:20px;width:auto;max-width:none}
+#mwz-family-bar .mwzfb-name{font-weight:600;white-space:nowrap}
+#mwz-family-bar .mwzfb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#mwz-family-bar .mwzfb-fam{margin-left:auto;font:500 10.5px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#3AA5E0;white-space:nowrap}
+#mwz-family-bar[data-family="frontier"] .mwzfb-fam{color:#D9A21F}
+@media (max-width:420px){#mwz-family-bar .mwzfb-fam{font-size:9px;letter-spacing:.06em}}
+@media print{#mwz-family-bar{display:none}}
+</style>
+<nav id="mwz-family-bar" data-site="export-radar" data-family="frontier" aria-label="mWz Consortium family">
+  <div class="mwzfb-in">
+    <a class="mwzfb-back" href="https://mwz-bankable-website.netlify.app/#/frontier"><span class="mwzfb-arrow" aria-hidden="true">←</span><span class="mwzfb-sr">Back to </span><img src="https://mwz-bankable-website.netlify.app/brand/mwz-mark.png" alt="" width="150" height="67"><span class="mwzfb-name">mWz Consortium</span></a>
+    <span class="mwzfb-fam">Frontier Organisations</span>
+  </div>
+</nav>
+<!-- /mWz family bar PART A -->
+<header class="band">
+  <span class="xh tl"><i></i></span><span class="xh tr"><i></i></span><span class="xh bl"><i></i></span><span class="xh br"><i></i></span>
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="brand/mwz-mark.png" alt="mWz" width="67" height="30"><h1>Export Readiness Radar</h1></div>
+      <div class="byline"><span class="by">by mWz Consortium</span><span class="mwz-chip is-planned">Issued for information</span></div>
+      <div class="sub">Consultancy prospects abroad for Malaysian architects, read every Monday from official development-bank data. Scores out of 100 are provisional. Market research, not legal advice.</div>
+    </div>
+    <div class="tblock" aria-label="Title block">
+      <div>Sheet</div><div>ER-01 · Leads</div>
+      <div>Scan</div><div id="tb-scan">—</div>
+      <div>Sources</div><div id="tb-src">—</div>
+      <div>Next scan</div><div>06:30 MYT every Monday</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls" role="search">
+    <div class="search">
+      <label class="sr" for="q">Search</label>
+      <input id="q" type="search" placeholder="Search everything: hospital, Uzbekistan, Ministry of Health…" autocomplete="off" aria-autocomplete="list" aria-controls="sugg">
+      <div id="sugg" class="sugg" role="listbox"></div>
+    </div>
+    <label class="sr" for="f-country">Country</label><select id="f-country"><option value="">All countries</option></select>
+    <label class="sr" for="f-sector">Sector</label><select id="f-sector"><option value="">All sectors</option></select>
+    <label class="sr" for="f-source">Source</label><select id="f-source"><option value="">All sources</option></select>
+    <label class="sr" for="f-contract">Type of work</label><select id="f-contract"><option value="Consultancy">Consultancy only</option><option value="">All tenders</option><option value="Works">Works only</option></select>
+    <button id="reset" type="button" class="mwz-btn mwz-btn-ghost">Reset</button>
+  </div>
+
+  <section class="kpis" aria-label="Summary">
+    <div class="kpi"><div class="n hot" id="k-ten">–</div><div class="l" id="k-ten-l">consultancy tenders open</div></div>
+    <div class="kpi"><div class="n" id="k-early">–</div><div class="l">early projects to approach</div></div>
+    <div class="kpi"><div class="n hot" id="k-fc">–</div><div class="l">design notices forecast in 90 days</div></div>
+    <div class="kpi"><div class="n" id="k-cl">–</div><div class="l">potential clients</div></div>
+    <div class="kpi"><div class="n" id="k-up">–</div><div class="l">last updated</div></div>
+  </section>
+
+  <section class="panels">
+    <div class="panel"><span class="code">ER-02</span><h2>Leads by country</h2><div class="ps">Consultancy tenders and early projects · tap a bar to filter</div><div id="p-country"></div></div>
+    <div class="panel"><span class="code">ER-03</span><h2>Leads by stage</h2><div class="ps">Earlier stages (S1–S4) leave the most room to form a team</div><div id="p-stage"></div></div>
+    <div class="panel"><span class="code">ER-04</span><h2>Coming up</h2><div class="ps">Deadlines and forecast notice dates, soonest first</div><div id="p-cal" class="rows"></div></div>
+    <div class="panel"><span class="code">ER-05</span><h2>Priority clients</h2><div class="ps">Priority A and B, best first</div><div id="p-cl" class="rows"></div></div>
+  </section>
+  <section class="panel"><span class="code">ER-06</span><h2>Sector mix</h2><div class="ps">Thirteen building sectors · tap a bar to filter</div><div id="p-sec"></div></section>
+
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+  <section id="view" role="tabpanel"></section>
+</main>
+
+<section class="wrap credit" aria-label="About this page">
+  <p><b>Export Readiness Radar</b> is built and owned by <b>mWz Consortium Sdn Bhd</b>. It is a commercial sample of how a consortium looks for work abroad. It is not a PAM service and is not endorsed by PAM.</p>
+  <p>The idea of a leads page for Malaysian architects comes from <b>ArchExport Intelligence</b>, a sample by Ar. Ahmad Ridha Razak. This page is a separate build with its own code and data.</p>
+  <p>© 2026 mWz Consortium Sdn Bhd. All rights reserved. The page, its code, its data and its selection of sources may not be copied, republished or scraped without written permission.</p>
+  <p>Every lead links to the bank's own page. Read it before you act. Scores and forecasts are estimates, not advice to bid. Eligibility rules differ between banks: check them in each notice.</p>
+</section>
+
+<script>
+(()=>{
+"use strict";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=iso=>{if(!iso)return"—";const d=new Date(iso+"T00:00:00");return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})};
+const days=iso=>Math.round((new Date(iso+"T00:00:00")-new Date(new Date().toDateString()))/864e5);
+let D=null, F={q:"",country:"",sector:"",source:"",contract:"Consultancy"}, TAB="tenders", SHOW=20, SORT="score";
+
+fetch("data/radar.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(d=>{D=d;init()}).catch(e=>{$("#tb-src").textContent="No data yet";
+    $("#view").innerHTML='<div class="empty">The first weekly scan has not run yet, or the data file could not be read ('+esc(e.message)+').</div>'});
+
+function init(){
+  const m=D.meta, ok=m.sources_ok, tot=m.sources_total;
+  $("#tb-scan").textContent=fmt(m.date);
+  $("#tb-src").innerHTML=`${tot} official sources, read weekly`;
+  const all=leads();
+  fill("#f-country",[...new Set(all.map(l=>l.country))].sort());
+  fill("#f-sector",D.sectors.filter(s=>all.some(l=>l.main_sector===s)));
+  fill("#f-source",D.sources.map(s=>s.source));
+  ["country","sector","source","contract"].forEach(k=>$("#f-"+k).addEventListener("change",e=>{F[k]=e.target.value;SHOW=20;render()}));
+  $("#reset").onclick=()=>{F={q:"",country:"",sector:"",source:"",contract:"Consultancy"};$("#q").value="";["country","sector","source","contract"].forEach(k=>$("#f-"+k).value=F[k]);render()};
+  search();
+  const h=location.hash.slice(1); if(["tenders","early","clients","calendar","registry","sources","method"].includes(h)) TAB=h;
+  render();
+}
+function fill(sel,vals){const s=$(sel);vals.forEach(v=>{const o=document.createElement("option");o.value=o.textContent=v;s.appendChild(o)})}
+function leads(){return D.tenders.concat(D.early)}
+function match(l){
+  if(F.country&&l.country!==F.country)return false;
+  if(F.sector&&!(l.sectors||[]).includes(F.sector))return false;
+  if(F.source&&l.source!==F.source)return false;
+  if(F.contract&&l.kind==="tender"&&l.contract!==F.contract)return false;
+  if(F.q){const t=(l.title+" "+(l.client||"")+" "+l.country+" "+(l.sectors||[]).join(" ")+" "+(l.project_name||"")+" "+l.source).toLowerCase();
+    if(!F.q.toLowerCase().split(/\s+/).every(w=>t.includes(w)))return false}
+  return true;
+}
+
+/* Predictive search: suggests countries, sectors, clients and titles as you type */
+function search(){
+  const q=$("#q"), box=$("#sugg"); let act=-1, items=[];
+  const idx=[];
+  new Set(leads().map(l=>l.country)).forEach(v=>idx.push({t:"Country",v}));
+  new Set(leads().flatMap(l=>l.sectors||[])).forEach(v=>idx.push({t:"Sector",v}));
+  new Set(D.clients.map(c=>c.name)).forEach(v=>idx.push({t:"Client",v}));
+  leads().forEach(l=>idx.push({t:l.kind==="tender"?"Tender":"Project",v:l.title,id:l.id}));
+  const show=()=>{
+    const s=q.value.trim().toLowerCase(); act=-1;
+    if(s.length<2){box.classList.remove("on");return}
+    const rank=x=>{const v=x.v.toLowerCase(),i=v.indexOf(s);return i<0?-1:(i===0?0:v[i-1]===" "?1:2)+(x.t==="Country"||x.t==="Sector"?-1:0)};
+    items=idx.map(x=>[rank(x),x]).filter(a=>a[0]>=0).sort((a,b)=>a[0]-b[0]||a[1].v.length-b[1].v.length).slice(0,8).map(a=>a[1]);
+    box.innerHTML=items.map((x,i)=>{const v=esc(x.v),i0=x.v.toLowerCase().indexOf(s);
+      const hl=esc(x.v.slice(0,i0))+"<b>"+esc(x.v.slice(i0,i0+s.length))+"</b>"+esc(x.v.slice(i0+s.length));
+      return `<div role="option" data-i="${i}"><span>${hl.length>200?v:hl}</span><small>${x.t}</small></div>`}).join("")
+      +`<div role="option" data-i="-2"><span>Search all for “${esc(q.value.trim())}”</span><small>Text</small></div>`;
+    box.classList.add("on");
+  };
+  const pick=i=>{box.classList.remove("on");
+    if(i===-2||i<0||!items[i]){F.q=q.value.trim();SHOW=20;render();return}
+    const x=items[i];
+    if(x.t==="Country"){F.country=x.v;$("#f-country").value=x.v;q.value="";F.q=""}
+    else if(x.t==="Sector"){F.sector=x.v;$("#f-sector").value=x.v;q.value="";F.q=""}
+    else if(x.t==="Client"){F.q=x.v;q.value=x.v;TAB="clients"}
+    else{F.q=x.v;q.value=x.v;TAB=x.t==="Tender"?"tenders":"early"}
+    SHOW=20;render();
+  };
+  let tmr; q.addEventListener("input",()=>{clearTimeout(tmr);tmr=setTimeout(show,90);if(!q.value){F.q="";render()}});
+  q.addEventListener("keydown",e=>{const n=box.querySelectorAll("div");
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();act=Math.max(0,Math.min(n.length-1,act+(e.key==="ArrowDown"?1:-1)));n.forEach((d,i)=>d.classList.toggle("act",i===act))}
+    else if(e.key==="Enter"){e.preventDefault();pick(act>=0?+n[act].dataset.i:-2)}
+    else if(e.key==="Escape")box.classList.remove("on")});
+  box.addEventListener("mousedown",e=>{const d=e.target.closest("div[data-i]");if(d){e.preventDefault();pick(+d.dataset.i)}});
+  q.addEventListener("blur",()=>setTimeout(()=>box.classList.remove("on"),120));
+}
+
+function render(){
+  const L=leads().filter(match), T=D.tenders.filter(match), E=D.early.filter(match);
+  const C=D.clients.filter(c=>(!F.country||c.country===F.country)&&(!F.sector||c.sectors.includes(F.sector))&&(!F.q||(c.name+" "+c.country).toLowerCase().includes(F.q.toLowerCase())));
+  const today=new Date().toISOString().slice(0,10), in90=new Date(Date.now()+90*864e5).toISOString().slice(0,10);
+  $("#k-ten").textContent=T.length; $("#k-early").textContent=E.length;
+  $("#k-ten-l").textContent=F.contract==="Consultancy"?"consultancy tenders open":F.contract==="Works"?"works tenders open":"tenders open";
+  ["country","sector","source"].forEach(k=>$("#f-"+k).classList.toggle("on",!!F[k]));
+  $("#k-fc").textContent=E.filter(l=>l.forecast&&l.forecast.from<=in90).length;
+  $("#k-cl").textContent=C.length; $("#k-up").textContent=fmt(D.meta.date).replace(/ \d{4}$/,"");
+  // Country bars
+  const cc={}; L.forEach(l=>cc[l.country]=(cc[l.country]||0)+1);
+  const cs=Object.entries(cc).sort((a,b)=>b[1]-a[1]).slice(0,16), cmax=cs[0]?cs[0][1]:1;
+  $("#p-country").innerHTML=cs.length?cs.map(([k,v])=>`<div class="hbar${F.country===k?" sel":""}" data-c="${esc(k)}" title="Filter by ${esc(k)}"><span class="t">${esc(k)}</span><span class="b" style="width:${v/cmax*100}%"></span><span class="v">${v}</span></div>`).join(""):'<div class="empty">No leads match.</div>';
+  $("#p-country").querySelectorAll(".hbar").forEach(b=>b.onclick=()=>{F.country=F.country===b.dataset.c?"":b.dataset.c;$("#f-country").value=F.country;render()});
+  // Stage bars
+  const st=["S1","S2","S3","S4","S5","S6"], sc=st.map(s=>L.filter(l=>l.stage===s).length), smax=Math.max(1,...sc);
+  $("#p-stage").innerHTML=`<div class="vbars">${st.map((s,i)=>`<div class="vb" title="${esc(D.stages[s])}" data-s="${s}"><div class="bar ${i>3?"tender":""}" style="height:${sc[i]/smax*100}%"><span>${sc[i]}</span></div></div>`).join("")}</div>
+   <div class="vlab">${st.map(s=>`<div>${s}</div>`).join("")}</div>
+   <div class="legend"><span><i style="background:var(--teal)"></i>Early project (S1–S4)</span><span><i style="background:var(--gold)"></i>Open tender (S5–S6)</span></div>`;
+  $("#p-stage").querySelectorAll(".vb").forEach(b=>b.onclick=()=>{TAB=+b.dataset.s[1]>4?"tenders":"early";render();$("#tabs").scrollIntoView({behavior:"smooth"})});
+  // Coming up
+  const ids=new Set(L.map(l=>l.id));
+  const cal=D.calendar.filter(c=>ids.has(c.id)&&c.date>=today);
+  $("#p-cal").innerHTML=cal.slice(0,7).map(c=>`<div class="r"><span class="d">${fmt(c.date)}</span><span><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title.length>110?c.title.slice(0,108).replace(/\s\S*$/,"")+"…":c.title)}</a> <span class="meta">(${esc(c.country)})</span></span><span class="tag ${c.type}">${c.type==="Forecast"?"Forecast":"Deadline"}</span></div>`).join("")||'<div class="empty">Nothing due in the next 120 days.</div>';
+  // Priority clients
+  $("#p-cl").innerHTML=C.filter(c=>c.priority!=="C").slice(0,10).map(c=>`<div class="r" style="grid-template-columns:40px 1fr auto"><span class="badge ${c.priority}">${c.priority}</span><span>${c.link?`<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}<div class="meta">${esc(c.sectors.join(" · "))}</div></span><span class="meta">${esc(c.country)}</span></div>`).join("")||'<div class="empty">No priority A or B clients match.</div>';
+  // Sectors
+  const sx={}; L.forEach(l=>sx[l.main_sector]=(sx[l.main_sector]||0)+1);
+  const ss=Object.entries(sx).sort((a,b)=>b[1]-a[1]), sm=ss[0]?ss[0][1]:1;
+  $("#p-sec").innerHTML=ss.map(([k,v])=>`<div class="hbar${F.sector===k?" sel":""}" data-s="${esc(k)}" style="grid-template-columns:190px 1fr 34px"><span class="t">${esc(k)}</span><span class="b" style="width:${v/sm*100}%"></span><span class="v">${v}</span></div>`).join("")||'<div class="empty">No leads match.</div>';
+  $("#p-sec").querySelectorAll(".hbar").forEach(b=>b.onclick=()=>{F.sector=F.sector===b.dataset.s?"":b.dataset.s;$("#f-sector").value=F.sector;render()});
+  tabs(T,E,C,cal); view(T,E,C,cal);
+}
+
+function tabs(T,E,C,cal){
+  const t=[["tenders","Tenders",T.length],["early","Early projects",E.length],["clients","Clients",C.length],["calendar","Calendar",cal.length],["registry","Registry",(D.registry||{}).total||0],["sources","Sources",(D.source_rank||[]).length||D.sources.length],["method","Method",""]];
+  $("#tabs").innerHTML=t.map(([k,n,c])=>`<button class="tab" role="tab" aria-selected="${TAB===k}" data-t="${k}">${n}${c!==""?`<b>${c}</b>`:""}</button>`).join("");
+  $("#tabs").querySelectorAll(".tab").forEach(b=>b.onclick=()=>{TAB=b.dataset.t;SHOW=20;history.replaceState(null,"","#"+TAB);render()});
+}
+
+function card(l){
+  const when=l.kind==="tender"
+    ? (l.deadline?`<span class="chip when">Due ${fmt(l.deadline)} · ${days(l.deadline)} days</span>`:`<span class="chip when">Deadline: see notice</span>`)
+    : `<span class="chip fc">Design notice forecast ${fmt(l.forecast.from)} – ${fmt(l.forecast.to)}</span>`;
+  const parts=Object.entries(l.score_parts||{}).map(([k,v])=>`${k} ${v}`).join(" · ");
+  return `<article class="lead p${l.priority}">
+   <div class="ring" style="--s:${l.score}" title="Score ${l.score} of 100, priority ${l.priority}"><span>${l.score}</span></div>
+   <div><h3><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a></h3>
+    <div class="chips">${l.new?'<span class="chip new">New</span>':""}${l.kind==="tender"?`<span class="chip ${l.contract==="Consultancy"?"cs":""}">${esc(l.contract)}</span>`:`<span class="chip cs">Design prospect</span>`}<span class="chip">${esc(l.country)}</span>${(l.sectors||[]).map(s=>`<span class="chip sec">${esc(s)}</span>`).join("")}<span class="chip" title="${esc(D.stages[l.stage])}">${l.stage}</span><span class="chip">${esc(l.source)}</span>${when}</div>
+    <div class="meta">${[l.client,l.notice_type,l.published?(l.kind==="early"?(l.published>new Date().toISOString().slice(0,10)?"Approval expected ":"Approved or listed "):"Published ")+fmt(l.published):"",l.stale?"not in this week's scan":""].filter(Boolean).map(esc).join(" · ")}</div>
+    ${(l.flags||[]).map(f=>`<div class="flag">⚑ ${esc(f)}</div>`).join("")}
+    <details><summary>Why this score${l.forecast?" and forecast":""}</summary><div class="why">
+     Priority ${l.priority} · ${esc(parts)}<br>
+     Stage: ${esc(D.stages[l.stage])}<br>
+     ${l.forecast?`Forecast basis: ${esc(l.forecast.basis)}; counted from ${fmt(l.forecast.anchor)}<br>`:""}
+     First seen ${fmt(l.first_seen)} · Source: <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)} page</a>${l.data_link?` · <a href="${esc(l.data_link)}" target="_blank" rel="noopener">IATI record</a>`:""}</div></details>
+   </div></article>`;
+}
+
+function list(arr,note,kind){
+  const sorted=[...arr].sort(SORT==="score"?(a,b)=>b.score-a.score:SORT==="date"?(a,b)=>(kind==="tender"?(a.deadline||"9"):a.forecast.from).localeCompare(kind==="tender"?(b.deadline||"9"):b.forecast.from):(a,b)=>(b.first_seen||"").localeCompare(a.first_seen||""));
+  return `<div class="tabbar"><div class="note">${note}</div><label class="sr" for="sort">Sort</label><select id="sort"><option value="score">Best score first</option><option value="date">${kind==="tender"?"Soonest deadline":"Soonest forecast"}</option><option value="new">Newest first</option></select></div>`
+   +(sorted.length?sorted.slice(0,SHOW).map(card).join(""):'<div class="empty">No leads match the filters.</div>')
+   +(sorted.length>SHOW?`<button class="more mwz-btn mwz-btn-ghost" id="more">Show ${Math.min(20,sorted.length-SHOW)} more of ${sorted.length-SHOW}</button>`:"");
+}
+
+let cur=[];
+function view(T,E,C,cal){
+  cur=[T,E,C,cal];
+  const v=$("#view");
+  if(TAB==="tenders") v.innerHTML=list(T,(F.contract==="Consultancy"?"Consultancy only: design, supervision, studies and plans. Change “Type of work” above to see works contracts. ":"")+"Each lead links to the bank's notice. Read its eligibility and joint-venture rules before you form a team.","tender");
+  else if(TAB==="early") v.innerHTML=list(E,"Projects before the design consultancy notice: pipeline, approved or with a general procurement notice. This is the time to form a team and meet the client. The forecast window is an estimate.","early");
+  else if(TAB==="clients") v.innerHTML=`<div class="tabbar"><div class="note">Executing agencies and clients named in open notices, and in recent contract awards for building work. Ranked by best lead score and activity.</div></div>`
+    +(C.length?`<div class="tscroll"><table class="t"><thead><tr><th>P</th><th>Client</th><th>Country</th><th>Sectors</th><th>Open</th><th>Awards</th></tr></thead><tbody>${C.slice(0,SHOW*3).map(c=>`<tr><td><span class="badge ${c.priority}">${c.priority}</span></td><td>${c.link?`<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}</td><td>${esc(c.country)}</td><td class="meta">${esc(c.sectors.join(", "))}</td><td>${c.leads}</td><td>${c.awards}</td></tr>`).join("")}</tbody></table></div>`:'<div class="empty">No clients match.</div>');
+  else if(TAB==="calendar") v.innerHTML=`<div class="tabbar"><div class="note">Deadlines (red) and forecast start of design notices (teal) for the next 120 days.</div></div><div class="panel rows">${cal.map(c=>`<div class="r"><span class="d">${fmt(c.date)}</span><span><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> <span class="meta">(${esc(c.country)})</span>${c.to?`<div class="meta">Window to ${fmt(c.to)}</div>`:""}</span><span class="tag ${c.type}">${c.type}</span></div>`).join("")||'<div class="empty">Nothing in the next 120 days.</div>'}</div>`;
+  else if(TAB==="registry") registry(v);
+  else if(TAB==="sources") v.innerHTML=sources();
+  else v.innerHTML=method();
+  const s=$("#sort"); if(s){s.value=SORT;s.onchange=e=>{SORT=e.target.value;render()}}
+  const m=$("#more"); if(m) m.onclick=()=>{SHOW+=20;render()};
+}
+
+const ACT={"Very active":"ok","Active":"ok","Slow":"warn","Dormant":"bad","Laggard":"bad","Too early":"meta","Not live":"meta"};
+function srcRow(r){
+  const f=r.facts||{};
+  const act=r.status==="live"?`<span class="${ACT[r.activity]||""}"><b>${esc(r.activity)}</b>${r.activity_score!=null?" · "+r.activity_score:""}</span><div class="meta">${f.weeks||0} weekly scans${f.new!=null?" · "+f.new+" new leads":""}${f.last_new?" · last new "+fmt(f.last_new):""}</div>`:`<span class="meta">Not read yet</span>${r.probe?`<div class="meta">Probe: ${esc(r.probe)}</div>`:""}`;
+  return `<tr><td>${r.rank}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a><div class="meta">${esc(r.group)} · ${esc(r.country)}</div></td><td class="meta">${esc(r.funding)}</td><td>${act}</td><td><b>${esc(r.confidence)}</b> · ${r.confidence_score}<div class="meta">${esc(r.confidence_basis)}</div></td><td>${esc(r.advice)||'<span class="meta">Batch '+r.batch+'</span>'}</td></tr>`;
+}
+function sources(){
+  const m=D.meta, rj=Object.entries(m.rejected||{}).sort((a,b)=>b[1]-a[1]);
+  const hist=(D.history||[]).slice(-30), R=D.source_rank||[];
+  const live=R.filter(r=>r.status==="live"), idle=R.filter(r=>r.status!=="live");
+  const head='<thead><tr><th>#</th><th>Source</th><th>Funding</th><th>Activity</th><th>Confidence</th><th>Advice</th></tr></thead>';
+  return `<div class="tabbar"><div class="note">Sources are read once a week and ranked from very active to laggard. Activity counts the last 13 weekly scans: how often the source answered, how many leads it gave and how many were new. Confidence scores who owns the data, how it is read and how reliably it answers. Laggards are removal candidates. The list is reviewed every quarter; the next review is ${fmt(m.next_review)}.</div></div>
+  <h3 class="sh">Read every week (${live.length})</h3>
+  <div class="tscroll"><table class="t">${head}<tbody>${live.map(srcRow).join("")}</tbody></table></div>
+  <h3 class="sh">Not read yet (${idle.length}): probed every week</h3>
+  <div class="tabbar"><div class="note">Each week the scan checks only whether these sites answer a plain request. A site that answers is a candidate to build; one that is blocked stays out. No bot check is bypassed.</div></div>
+  <div class="tscroll"><table class="t">${head}<tbody>${idle.map(srcRow).join("")}</tbody></table></div>
+  <h3 class="sh">This week's scan</h3>
+  <div class="tscroll"><table class="t"><thead><tr><th>Source</th><th>Status</th><th>Read</th><th>Kept</th><th>Checked</th></tr></thead><tbody>
+  ${D.sources.map(s=>`<tr><td>${esc(s.source)}</td><td class="${s.ok?"ok":"bad"}">${s.ok?"Answering":"Failed: "+esc(s.error||"")}</td><td>${s.items}</td><td>${s.kept??0}</td><td class="meta">${esc((s.checked||"").replace("T"," ").slice(0,16))} UTC</td></tr>`).join("")}
+  </tbody></table></div>
+  <div class="panels"><div class="panel"><h2>Validation</h2><div class="ps">${m.scanned} notices read this week. Each lead must pass every check before it is shown.</div>
+   <div class="rows">${rj.map(([k,n])=>`<div class="r" style="grid-template-columns:1fr auto"><span>${esc(k)}</span><span class="d">${n}</span></div>`).join("")}
+   <div class="r" style="grid-template-columns:1fr auto"><span>Country not in scope</span><span class="d">${m.out_of_scope}</span></div></div></div>
+   <div class="panel"><h2>Trend</h2><div class="ps">Open tenders and early projects per weekly scan</div>${spark(hist)}</div></div>`;
+}
+let REG=null, RF={region:"",country:"",job:"",status:""}, RSHOW=40;
+function registry(v){
+  if(!REG){v.innerHTML='<div class="empty">Loading the registry…</div>';
+    fetch("data/registry.json?v="+Date.now()).then(r=>r.json()).then(j=>{REG=Object.values(j.records||{});view(...cur)}).catch(()=>{v.innerHTML='<div class="empty">The registry fills after the first weekly scan.</div>'});return}
+  const S=D.registry||{}, opt=(k)=>[...new Set(REG.map(r=>r[k]).filter(Boolean))].sort();
+  const rows=REG.filter(r=>(!RF.region||r.region===RF.region)&&(!RF.country||r.country===RF.country)&&(!RF.job||r.job===RF.job)&&(!RF.status||r.status===RF.status))
+    .sort((a,b)=>b.first_seen.localeCompare(a.first_seen)||a.title.localeCompare(b.title));
+  const sel=(k,l,vals)=>`<label class="sr" for="rf-${k}">${l}</label><select id="rf-${k}" data-k="${k}"><option value="">All ${l.toLowerCase()}</option>${vals.map(x=>`<option${RF[k]===x?" selected":""}>${esc(x)}</option>`).join("")}</select>`;
+  const bar=(arr)=>{const mx=Math.max(1,...arr.map(x=>x[1]));return arr.slice(0,8).map(([k,n])=>`<div class="hbar" style="grid-template-columns:150px 1fr 34px"><span class="t">${esc(k)}</span><span class="b" style="width:${n/mx*100}%"></span><span class="v">${n}</span></div>`).join("")};
+  v.innerHTML=`<div class="tabbar"><div class="note">Every project and tender the Radar has captured since ${fmt(S.first)}, kept permanently. “Gone” means it was no longer on its source at a later scan. Job type: Architect (the notice names an architect), Consultancy, Works, Other, or Early project (before the design notice).</div></div>
+  <div class="panels"><div class="panel"><h2>By region</h2><div class="ps">${S.total} captured · ${S.open} open</div>${bar(S.by_region||[])}</div>
+   <div class="panel"><h2>By job type</h2><div class="ps">Type of work</div>${bar(S.by_job||[])}</div>
+   <div class="panel"><h2>By country</h2><div class="ps">Top eight</div>${bar(S.by_country||[])}</div></div>
+  <div class="tabbar" style="margin-top:18px">${sel("region","Region",opt("region"))}${sel("country","Country",opt("country"))}${sel("job","Job type",opt("job"))}${sel("status","Status",["Open","Gone"])}</div>
+  <div class="tscroll"><table class="t"><thead><tr><th>First seen</th><th>Lead</th><th>Country</th><th>Job</th><th>Sector</th><th>Source</th><th>Status</th></tr></thead><tbody>
+  ${rows.slice(0,RSHOW).map(r=>`<tr><td class="meta">${fmt(r.first_seen)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></td><td>${esc(r.country)}<div class="meta">${esc(r.region)}</div></td><td>${esc(r.job)}</td><td class="meta">${esc(r.sector)}</td><td class="meta">${esc(r.source)}</td><td class="${r.status==="Open"?"ok":"meta"}">${esc(r.status)}${r.gone_on?" · "+fmt(r.gone_on):""}</td></tr>`).join("")||'<tr><td colspan="7" class="empty">No records match.</td></tr>'}
+  </tbody></table></div>${rows.length>RSHOW?`<button class="more mwz-btn mwz-btn-ghost" id="rmore">Show 40 more of ${rows.length-RSHOW}</button>`:""}`;
+  v.querySelectorAll("select[data-k]").forEach(e=>e.onchange=()=>{RF[e.dataset.k]=e.value;RSHOW=40;registry(v)});
+  const rm=$("#rmore"); if(rm) rm.onclick=()=>{RSHOW+=40;registry(v)};
+}
+function spark(h){
+  if(h.length<2)return'<div class="empty">The trend shows after two weekly scans.</div>';
+  const W=520,H=150,mx=Math.max(1,...h.map(x=>Math.max(x.tenders,x.early))),X=i=>20+i*(W-40)/(h.length-1),Y=v=>H-20-v/mx*(H-40);
+  const path=k=>h.map((x,i)=>(i?"L":"M")+X(i).toFixed(1)+","+Y(x[k]).toFixed(1)).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Trend of leads"><path d="${path("early")}" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="${path("tenders")}" fill="none" stroke="var(--gold)" stroke-width="2"/>
+   <text x="20" y="${H-4}" fill="var(--muted)" font-size="11" font-family="IBM Plex Mono">${fmt(h[0].date)}</text><text x="${W-20}" y="${H-4}" text-anchor="end" fill="var(--muted)" font-size="11" font-family="IBM Plex Mono">${fmt(h[h.length-1].date)}</text></svg>
+   <div class="legend"><span><i style="background:var(--teal)"></i>Early projects</span><span><i style="background:var(--gold)"></i>Open tenders</span></div>`;
+}
+function method(){
+  const fr=D.forecast_rule;
+  return `<div class="method">
+  <h3>What is scanned</h3><p>Each Monday at 06:30 Malaysia time the scan reads: the World Bank procurement notices and projects interfaces; the AIIB project procurement list; the IsDB project procurement tenders; and the UNDP procurement notices feed; and the ADB, AfDB and AFD projects in their official IATI open-data publications, through d-portal.org. A further list of national portals and donor sources is probed every week and added only when it answers a plain request. The ADB and AfDB websites refuse automated readers, so their tender notices are not covered here: check adb.org/projects/tenders and afdb.org directly. Each lead links to the bank's own page.</p>
+  <h3>Consultancy prospects</h3><p>Each tender is marked Consultancy (design, supervision, studies, plans, advisory), Works (construction, rehabilitation, design and build) or Other. The page opens on consultancy only. Early projects are all design prospects: the design consultancy notice is still to come.</p>
+  <h3>Which countries</h3><p>Southeast Asia, South Asia, Central Asia and the Caucasus, East Asia and the Pacific, the Middle East and Africa. Malaysia is left out: this is for work abroad.</p>
+  <h3>How a lead is sorted</h3><p>The title and description are matched to thirteen building sectors, such as healthcare, education, transport and civic buildings. A lead is kept only if it reads as an architect's work, for example design, supervision, a masterplan or building works, and not the supply of goods such as equipment or medicine.</p>
+  <h3>Stages</h3><ul>${Object.entries(D.stages).map(([k,v])=>`<li><b>${k}</b> ${esc(v)}</li>`).join("")}</ul>
+  <h3>Forecast</h3><p>For an early project, the forecast gives a window in which the design consultancy notice is likely to appear. It counts from the approval date or the general procurement notice. The window is measured from real World Bank projects once at least eight have both dates; until then a default rule applies.</p>
+  <table class="t"><thead><tr><th>From stage</th><th>Window (months)</th><th>Basis</th></tr></thead><tbody>${Object.entries(fr.table).map(([k,v])=>`<tr><td>${k}</td><td>${v[0]} – ${v[1]}</td><td class="meta">${esc(fr.basis[k])}</td></tr>`).join("")}</tbody></table>
+  <h3>Score</h3><p>Out of 100: sector match (25), architect's share of the work (30), consulting service (15), market (10, more for mWz's priority markets), time to respond or prepare (10), named client (10). A is 80 or more, B is 65 or more. The score is provisional and is not advice to bid.</p>
+  <h3>Checks before a lead is shown</h3><p>Title present; link on the bank's official site; country in scope; dates readable; deadline not before publication; deadline not passed; not a duplicate of another notice. A lead not seen for three weekly scans is removed from the live tabs, unless its source failed; it stays in the Registry.</p>
+  </div>`;
+}
+})();
+</script>
+<!-- mWz family bar v1.3 · PART B · paste immediately before the closing </body> tag. Do not edit. -->
+<aside id="mwz-family-footer" aria-label="mWz Consortium family">
+  <noscript><p style="max-width:1160px;margin:0 auto;padding:18px 20px"><a href="https://mwz-bankable-website.netlify.app/" style="color:#C79404">← mWz Consortium</a> · MWZ Consortium Sdn Bhd · 201401014083 (1090169-U) · info@mwzconsortium.com</p></noscript>
+</aside>
+<style id="mwzff-style">
+#mwz-family-footer,#mwz-family-footer *{box-sizing:border-box;margin:0;padding:0;border:0;letter-spacing:normal;text-transform:none;float:none}
+#mwz-family-footer{display:block;background:#0A1826;color:#E4EEF6;border-top:2px solid #C79404;font:400 14px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+#mwz-family-footer .mwzff-in{max-width:1160px;margin:0 auto;padding:28px 20px 24px}
+#mwz-family-footer .mwzff-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.12)}
+#mwz-family-footer .mwzff-home{display:inline-flex;align-items:center;gap:10px;color:#C79404;text-decoration:none;font-weight:600}
+#mwz-family-footer .mwzff-home:hover span{text-decoration:underline;text-underline-offset:3px}
+#mwz-family-footer .mwzff-home img{display:block;height:26px;width:auto;max-width:none}
+#mwz-family-footer .mwzff-line{color:#94AFC4;font-size:13px;max-width:62ch}
+#mwz-family-footer .mwzff-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;padding:18px 0}
+#mwz-family-footer .mwzff-h{font:500 10px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}
+#mwz-family-footer .mwzff-h.edu{color:#3AA5E0} #mwz-family-footer .mwzff-h.fro{color:#D9A21F}
+#mwz-family-footer ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+#mwz-family-footer li{list-style:none}
+#mwz-family-footer a{color:#E4EEF6;text-decoration:none}
+#mwz-family-footer .mwzff-cols a:hover{color:#C79404}
+#mwz-family-footer a:focus-visible{outline:2px solid #C79404;outline-offset:2px}
+#mwz-family-footer .mwzff-sub{display:block;font-size:12px;color:#94AFC4}
+#mwz-family-footer .mwzff-cur{font-weight:600}
+#mwz-family-footer .mwzff-cur em{font:500 9.5px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#C79404;margin-left:8px}
+#mwz-family-footer .mwzff-legal{font-size:12px;line-height:1.7;color:#94AFC4;border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
+@media (max-width:560px){#mwz-family-footer .mwzff-cols{grid-template-columns:1fr}}
+@media print{#mwz-family-footer{background:#fff;color:#000}}
+</style>
+<script id="mwzfb-script">
+(function(){
+  var HOME='https://mwz-bankable-website.netlify.app/';
+  var FAM={
+    education:{title:'Professional Education',cls:'edu',offers:[
+      {id:'pe',name:'mWz Professional Education',url:'https://mwz-pe.netlify.app/'},
+      {id:'esg',name:'UKM ESG™ Business Platform',url:'https://ukm-esg-biz.netlify.app/'},
+      {id:'cursus',name:'CURSUS ACADEMIA™',url:'https://mwz-cdm-academia.netlify.app/'}]},
+    frontier:{title:'Frontier Organisations',cls:'fro',offers:[
+      {id:'vitruvius',name:'VITRUVIUS™',url:'https://mwz-frontier-vertical.netlify.app/',sub:['Technical sheets','https://vitruvius-agentic-archi-practice.netlify.app/']},
+      {id:'athenaeum',name:'ATHENAEUM™',url:'https://frontier-pcwd.netlify.app/',sub:['Prospectus and free duty check','https://athenaeum-ai.netlify.app/']},
+      {id:'vector',name:'VECTOR™',url:'https://mwz-vector-ai.netlify.app/'},
+      {id:'valetudinarium',name:'VALETUDINARIUM™',url:'https://mwz-valetudinarium.netlify.app/'},
+      {id:'tabularium',name:'TABULARIUM™',url:'https://mwz-tabularium.netlify.app/'},
+      {id:'fides',name:'FIDES™',url:'https://mwz-fides.netlify.app/'}]}
+  };
+  var OFFER={'pe':'pe','esg':'esg','cursus':'cursus','vitruvius':'vitruvius','vitruvius-sheets':'vitruvius','athenaeum':'athenaeum','athenaeum-prospectus':'athenaeum','vector':'vector','valetudinarium':'valetudinarium','tabularium':'tabularium','fides':'fides'};
+  var bar=document.getElementById('mwz-family-bar');
+  var site=bar?bar.getAttribute('data-site'):'';
+  var fam=bar?bar.getAttribute('data-family'):'';
+  if(!FAM[fam]) fam='education';
+  var hub=HOME+'#/'+fam, cur=OFFER[site]||'';
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  /* Smart back: if the visitor arrived from mWz and has not moved within this site, step back in history
+     (returning to the exact spot they left); otherwise open the family hub on the mWz site. */
+  var KEY='mwz-family-entry';
+  try{
+    var ref=document.referrer||'', origin=HOME.replace(/^(https?:\/\/[^\/]+).*$/,'$1');
+    if(ref.indexOf(origin)===0 && !sessionStorage.getItem(KEY)){
+      sessionStorage.setItem(KEY, JSON.stringify({href:location.href,len:history.length}));
+    }
+  }catch(e){}
+  function smartBack(ev){
+    try{
+      var e=JSON.parse(sessionStorage.getItem(KEY)||'null');
+      if(e && e.href===location.href && e.len===history.length && history.length>1){
+        ev.preventDefault(); sessionStorage.removeItem(KEY); history.back();
+      }
+    }catch(err){}
+  }
+  var back=bar?bar.querySelector('.mwzfb-back'):null;
+  if(back) back.addEventListener('click',smartBack);
+  /* Family footer, generated from one list so it is identical on every site */
+  var ft=document.getElementById('mwz-family-footer'); if(!ft) return;
+  function col(k){
+    var F=FAM[k];
+    return '<div><p class="mwzff-h '+F.cls+'">'+F.title+'</p><ul>'+F.offers.map(function(o){
+      var main=(o.id===cur)?'<span class="mwzff-cur" aria-current="page">'+esc(o.name)+'<em>You are here</em></span>':'<a href="'+o.url+'">'+esc(o.name)+'</a>';
+      return '<li>'+main+(o.sub?'<a class="mwzff-sub" href="'+o.sub[1]+'">'+esc(o.sub[0])+'</a>':'')+'</li>';
+    }).join('')+'</ul></div>';
+  }
+  ft.innerHTML='<div class="mwzff-in">'+
+    '<div class="mwzff-top"><a class="mwzff-home" href="'+hub+'"><img src="'+HOME+'brand/mwz-mark.png" alt="" width="150" height="67"><span>← Back to mWz Consortium</span></a>'+
+    '<p class="mwzff-line">Twenty-five Malaysian professional firms working as one to plan, prepare for financing and deliver major developments, and to train the professionals who lead them.</p></div>'+
+    '<div class="mwzff-cols">'+col('education')+col('frontier')+'</div>'+
+    '<p class="mwzff-legal">MWZ Consortium Sdn Bhd · 201401014083 (1090169-U) · MATRADE-registered services exporter, Reg. 541296<br>5D Level 4, Jalan Tunku Ampuan Zabedah F9/F, 40100 Shah Alam, Selangor · General enquiries: info@mwzconsortium.com</p>'+
+  '</div>';
+  var fh=ft.querySelector('.mwzff-home'); if(fh) fh.addEventListener('click',smartBack);
+})();
+</script>
+<!-- /mWz family bar PART B -->
+</body>
+</html>
